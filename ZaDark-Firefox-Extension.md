@@ -1,1 +1,0 @@
-ZaDark Firefox Extension
