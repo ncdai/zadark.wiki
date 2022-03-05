@@ -1,1 +1,1 @@
-Welcome to the za-dark wiki!
+Welcome to the ZaDark wiki!
