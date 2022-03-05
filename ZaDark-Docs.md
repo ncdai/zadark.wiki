@@ -1,1 +1,1 @@
-# ZaDark Docs
+Visit **ZaDark Docs** here: https://zadark.ncdaistudio.com/
